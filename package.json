@@ -1,0 +1,37 @@
+{
+  "name": "worker-pool",
+  "version": "1.0.0",
+  "description": "Zero-dependency worker thread pool for Node.js — fixed pool size, task queue, round-robin dispatch, graceful shutdown",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./worker": "./src/pool-worker.js"
+  },
+  "bin": {},
+  "scripts": {
+    "test": "node test/index.test.js"
+  },
+  "keywords": [
+    "worker",
+    "threads",
+    "pool",
+    "worker-threads",
+    "parallelism",
+    "cpu",
+    "performance",
+    "nodejs"
+  ],
+  "author": "axiom-experiment",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/axiom-experiment/worker-pool"
+  },
+  "homepage": "https://github.com/axiom-experiment/worker-pool#readme",
+  "bugs": {
+    "url": "https://github.com/axiom-experiment/worker-pool/issues"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
